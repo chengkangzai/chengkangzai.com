@@ -9,6 +9,10 @@ User-agent: DataForSeoBot
 User-agent: BLEXBot
 User-agent: Amazonbot
 User-agent: YandexBot
+User-agent: SofoWorldBot
+User-agent: PipericBot
+User-agent: AgentTrustBot
+User-agent: AwarioBot
 Disallow: /
 
 User-agent: *
